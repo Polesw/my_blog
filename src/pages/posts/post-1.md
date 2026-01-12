@@ -1,15 +1,14 @@
 ---
 layout: ../../layouts/MarkdownPostLayout.astro
 title: "My First Blog Post"
-pubDate: 2025-09-29
+pubDate: 29-09-2025
 description: "This is the first post on my new blog."
 author: "Polesw"
 image:
     url: "https://docs.astro.build/assets/rose.webp"
     alt: "The Astro logo on a dark background."
-tags: ["astro", "blog", "frontend", "web"]
+tags: ["astro", "blog", "frontend", "web", "banana"]
 ---
-
 Welcome to my _new blog_ about lerning Astro! Here i will share my progress building my blog.
 
 ## What I've Accomplished

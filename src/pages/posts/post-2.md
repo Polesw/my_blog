@@ -1,7 +1,7 @@
 ---
 layout: ../../layouts/MarkdownPostLayout.astro
 title: "My Second Blog Post"
-pubDate: 2025-09-29
+pubDate: 29-09-2025
 description: "This is the second post on my new blog."
 author: "Polesw"
 image:
